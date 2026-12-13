@@ -21,7 +21,9 @@ I specialize in building reliable, maintainable and reproducible test automation
 
 I maintain [Sparkcube Labs](https://github.com/sparkcubelabs), an independent engineering laboratory focused on practical software quality, automation, artificial intelligence and reliable infrastructure.
 
-### AI-Assisted API Quality Engineering
+### [AI-Assisted API Quality Engineering](https://github.com/sparkcubelabs/api-quality-engineering-portfolio)
+
+[Explore the architecture, engineering case studies and verification evidence](https://github.com/sparkcubelabs/api-quality-engineering-portfolio)
 
 A local-first engineering platform featuring:
 
