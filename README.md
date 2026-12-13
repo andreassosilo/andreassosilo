@@ -1,8 +1,51 @@
-### Hi there 👋
+# Hi, I'm Andreas
 
-<br>
+**QA Automation & DevOps Engineer | Software Quality Engineering | AI Engineering**
 
-Nice to meet you. My name is Andreas. I'm a passionate Full Stack TypeScript Developer, Mechatronics Engineer, and blockchain enthusiast. If you have the drive and passion in web development, IoT or blockchain, I would love to connect with you.
+Based in Germany, with a background in software development and mechatronics engineering.
+
+I specialize in building reliable, maintainable and reproducible test automation solutions, combining modern software engineering practices with AI-assisted quality engineering.
+
+## Engineering Focus
+
+| Domain | Technologies |
+|---|---|
+| Test Automation | Playwright, Postman, Vitest |
+| API & Contract Testing | REST, OpenAPI, JSON Schema, Ajv |
+| Software Engineering | TypeScript, JavaScript, Python, PostgreSQL |
+| DevOps | Jenkins, GitHub Actions, Podman, AWS, Linux |
+| AI Engineering | Ollama, MCP, AI Agents, GitHub Copilot, Cline |
+| Observability | Prometheus, Grafana |
+
+## Featured Project: Sparkcube Labs
+
+I maintain [Sparkcube Labs](https://github.com/sparkcubelabs), an independent engineering laboratory focused on practical software quality, automation, artificial intelligence and reliable infrastructure.
+
+### AI-Assisted API Quality Engineering
+
+A local-first engineering platform featuring:
+
+- 341 automated verification tests
+- 303 CI-compatible test cases
+- Custom MCP server with eight read-only engineering tools
+- API contract validation and synthetic failure simulation
+- Streaming AI inference and performance testing
+- Persistent observability with 28 Grafana panels
+- Reproducible CI/CD quality gates
+- Verified backup and isolated restoration procedures
+
+## Certifications
+
+- ISTQB Certified Tester Foundation Level
+- AWS Certified Cloud Practitioner
+
+## Engineering Principles
+
+Reliability, maintainability, reproducibility, security by design and continuous learning.
+
+**Build. Test. Automate. Improve.**
+
+---
 
 **Languages & Tools:**  
 
